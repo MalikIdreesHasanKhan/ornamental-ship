@@ -3,8 +3,8 @@
 
 Ornament in the shape of a ship for HackClub Advent Day6. Tis' the day before my physics exam.
 
-![schematic](adventhabibi.kicad_sch)
-![pcb](adventhabibi.kicad_pcb)
+![schematic](schematic.png)
+![pcb](pcb.png)
 
 ## Bill of materials (Digikey)
 -10 LEDs - INR 200
