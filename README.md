@@ -1,5 +1,5 @@
 # ornamental-ship
-![3d-render](ship.png)
+![3d-render](adventhabibi.png)
 
 Ornament in the shape of a ship for HackClub Advent Day6. Tis' the day before my physics exam.
 
